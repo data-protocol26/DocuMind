@@ -23,16 +23,3 @@ Tech Stack
 - Database - SQLite
 
 - AI Integration - Google Gemini API
-
-
-Project Structure
-
-- "backend/" –> Backend application
-- "documents/" –> Document storage
-- "tests/" –> Testing files
-- ".venv/" –> Python virtual environment
-
-
-Project Status
-
-Currently in the initial development phase.
