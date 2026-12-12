@@ -4,4 +4,4 @@ app = FastAPI()
 
 @app.get("/")
 def home():
-    return {"message": "COC Project API is running!"}
+    return {"message": "Working"}
